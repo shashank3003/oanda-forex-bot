@@ -1,0 +1,19 @@
+{
+  "trade_risk": 20,
+  "pairs": {
+    "EUR_USD": {
+      "n_ma": 12,
+      "n_std": 2.5,
+      "maxspread": 0.0004,
+      "mingain": 0.0014,
+      "riskreward": 1.2
+    },
+    "GBP_JPY": {
+      "n_ma": 10,
+      "n_std": 2.5,
+      "maxspread": 0.03,
+      "mingain": 0.0014,
+      "riskreward": 1.2
+    }
+  }
+}
